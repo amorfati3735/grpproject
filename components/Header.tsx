@@ -4,8 +4,8 @@ import { CodeIcon, PresentationIcon, FileTextIcon } from './LucideIcons';
 type View = 'presentation' | 'code';
 
 interface HeaderProps {
-  currentView: View;
-  setView: (view: View) => void;
+    currentView: View;
+    setView: (view: View) => void;
 }
 
 const Header: React.FC<HeaderProps> = ({ currentView, setView }) => {
@@ -16,14 +16,14 @@ const Header: React.FC<HeaderProps> = ({ currentView, setView }) => {
     return (
         <header className="w-full flex justify-start items-center p-2 mb-4">
             <div className="flex items-center gap-2 p-1 bg-black/30 backdrop-blur-md rounded-xl border border-white/10 shadow-lg">
-                <button 
+                <button
                     onClick={() => setView('presentation')}
                     className={`${baseClasses} ${currentView === 'presentation' ? activeClasses : inactiveClasses}`}
                     aria-label="Switch to Presentation View"
                 >
                     <PresentationIcon />
                 </button>
-                 <button 
+                <button
                     onClick={() => setView('code')}
                     className={`${baseClasses} ${currentView === 'code' ? activeClasses : inactiveClasses}`}
                     aria-label="Switch to Code and Terminal View"
@@ -31,7 +31,7 @@ const Header: React.FC<HeaderProps> = ({ currentView, setView }) => {
                     <CodeIcon />
                 </button>
                 <a
-                    href="https://drive.google.com/file/d/1Wb29dlD3Jl4VJu6ebl5Ck78ME63wCuEP/view?usp=sharing"
+                    href="https://drive.google.com/file/d/12DCAfOp2OJ2Me3rjbI3Sgq0l_93cVJqS/view?usp=drive_link"
                     target="_blank"
                     rel="noopener noreferrer"
                     className={`${baseClasses} ${inactiveClasses}`}
